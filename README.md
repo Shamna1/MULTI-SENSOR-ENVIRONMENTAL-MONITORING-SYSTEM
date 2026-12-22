@@ -1,2 +1,2 @@
 # MULTI-SENSOR-ENVIRONMENTAL-MONITORING-SYSTEM
-Sensor Monitoring using LPC2129
+multi-Sensor Monitoring using LPC2129
